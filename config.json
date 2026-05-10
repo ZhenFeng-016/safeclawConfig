@@ -1,0 +1,5 @@
+{
+ "APP_API_BASE_URL": "http://124.222.38.181/api/public/apps/3",
+  "wins_update_url": "http://claw.arcticute.com/win/",
+  "mac_update_url": "http://claw.arcticute.com/mac/"
+}
